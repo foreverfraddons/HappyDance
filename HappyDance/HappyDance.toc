@@ -2,7 +2,7 @@
 ## Title: |cffe0a87fHappy Dance|r
 ## Notes: A short show when something good happens: a boss falls, a level, exalted, a good drop. Never over a fight.
 ## Author: Fatedfr
-## Version: 0.2.0
+## Version: 0.2.1
 ## SavedVariables: HappyDanceDB
 ## IconTexture: Interface\AddOns\HappyDance\Media\icon
 ## OptionalDeps: CommandCenter
