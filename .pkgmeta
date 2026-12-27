@@ -1,0 +1,9 @@
+package-as: HappyDance
+
+move-folders:
+  HappyDance/HappyDance: HappyDance
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
